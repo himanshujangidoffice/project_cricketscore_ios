@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="3gl-pX-Cra">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Custom SplashVC-->
+        <scene sceneID="z16-HF-uYm">
+            <objects>
+                <viewController storyboardIdentifier="CustomSplash_VC" id="M8W-VF-lAl" customClass="CustomSplash_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qOB-77-MUn">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="logo-v-white" translatesAutoresizingMaskIntoConstraints="NO" id="4uy-S1-xVU">
+                                <rect key="frame" x="96.666666666666686" y="386" width="200" height="80"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="80" id="AJr-nd-qSD"/>
+                                    <constraint firstAttribute="width" constant="200" id="Kpo-jo-2T9"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="UY2-5V-NM9"/>
+                        <color key="backgroundColor" name="primaryColor_4EAB86"/>
+                        <constraints>
+                            <constraint firstItem="4uy-S1-xVU" firstAttribute="centerY" secondItem="qOB-77-MUn" secondAttribute="centerY" id="de6-fv-V3f"/>
+                            <constraint firstItem="4uy-S1-xVU" firstAttribute="centerX" secondItem="qOB-77-MUn" secondAttribute="centerX" id="eAC-mE-va5"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="mCT-XN-irZ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mGK-NX-jES" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-162.59541984732823" y="-49.295774647887328"/>
+        </scene>
+        <!--Main Tab BarVC-->
+        <scene sceneID="iUH-Id-waN">
+            <objects>
+                <tabBarController storyboardIdentifier="MainTabBar_VC" id="eTJ-G4-fzD" customClass="MainTabBar_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="lBN-zp-Gz7">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="49"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" name="white_FFFFFF"/>
+                    </tabBar>
+                    <connections>
+                        <outlet property="tabSelection" destination="lBN-zp-Gz7" id="QwQ-WD-FgI"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="AZ1-DU-ADM" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="708" y="-49"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="XsJ-SR-iHZ">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="3gl-pX-Cra" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="gnK-PO-bhC">
+                        <rect key="frame" x="0.0" y="59" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="M8W-VF-lAl" kind="relationship" relationship="rootViewController" id="tEf-j4-gKg"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="0kB-aO-Ovc" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1089.3129770992366" y="-49.295774647887328"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="logo-v-white" width="135.44000244140625" height="77.040000915527344"/>
+        <namedColor name="primaryColor_4EAB86">
+            <color red="0.0" green="0.72156862745098038" blue="0.52549019607843139" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="white_FFFFFF">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

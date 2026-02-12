@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" rowHeight="424" id="KGk-i7-Jjw" customClass="Live_PlayerofMatch" customModule="CricbuzzPlus" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="424"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="424"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="l8b-YD-dSc">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="319"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="eq0-tv-Nto">
+                                <rect key="frame" x="10" y="8" width="300" height="306"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="PLAYER OF THE MATCH" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eHD-jp-Cwy">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="25"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="25" id="Kob-B0-0aM"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="VmA-tz-6tu">
+                                        <rect key="frame" x="0.0" y="30" width="300" height="276"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ljf-eU-7jq">
+                                                <rect key="frame" x="0.0" y="0.0" width="40" height="276"/>
+                                                <subviews>
+                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="playerImage" translatesAutoresizingMaskIntoConstraints="NO" id="HDs-y6-7Xd">
+                                                        <rect key="frame" x="0.0" y="0.0" width="40" height="276"/>
+                                                    </imageView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="40" id="Nte-pw-u0Y"/>
+                                                    <constraint firstItem="HDs-y6-7Xd" firstAttribute="leading" secondItem="ljf-eU-7jq" secondAttribute="leading" id="ecV-dt-cpt"/>
+                                                    <constraint firstAttribute="bottom" secondItem="HDs-y6-7Xd" secondAttribute="bottom" id="flL-5K-eSI"/>
+                                                    <constraint firstAttribute="trailing" secondItem="HDs-y6-7Xd" secondAttribute="trailing" id="j7k-xt-TO6"/>
+                                                    <constraint firstAttribute="height" constant="40" id="jXL-iR-ren"/>
+                                                    <constraint firstItem="HDs-y6-7Xd" firstAttribute="top" secondItem="ljf-eU-7jq" secondAttribute="top" id="uj7-ln-B4K"/>
+                                                </constraints>
+                                            </view>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Steven Smith" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oUh-lK-46G">
+                                                <rect key="frame" x="50" y="0.0" width="250" height="276"/>
+                                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="14"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="eq0-tv-Nto" secondAttribute="trailing" constant="10" id="64X-LJ-gMl"/>
+                            <constraint firstItem="eq0-tv-Nto" firstAttribute="top" secondItem="l8b-YD-dSc" secondAttribute="top" constant="8" id="7HQ-df-5uO"/>
+                            <constraint firstItem="eq0-tv-Nto" firstAttribute="leading" secondItem="l8b-YD-dSc" secondAttribute="leading" constant="10" id="XTk-Uu-jka"/>
+                            <constraint firstAttribute="bottom" secondItem="eq0-tv-Nto" secondAttribute="bottom" constant="5" id="dvf-Ys-pch"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="l8b-YD-dSc" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="5eN-S4-cD3"/>
+                    <constraint firstAttribute="bottom" secondItem="l8b-YD-dSc" secondAttribute="bottom" id="N5F-q1-WSb"/>
+                    <constraint firstItem="l8b-YD-dSc" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="frd-jo-LZC"/>
+                    <constraint firstAttribute="trailing" secondItem="l8b-YD-dSc" secondAttribute="trailing" id="zIn-Wk-Dfr"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="imgPlayerImage" destination="HDs-y6-7Xd" id="s39-br-tpX"/>
+                <outlet property="lblPlayerName" destination="oUh-lK-46G" id="FPZ-ZS-LPt"/>
+                <outlet property="lbl_TitlePlayerOFMatch" destination="eHD-jp-Cwy" id="wDr-5a-BEO"/>
+                <outlet property="viewPlayerDetail" destination="VmA-tz-6tu" id="w7i-SB-fPA"/>
+                <outlet property="viewPlayerImage" destination="ljf-eU-7jq" id="i8a-2G-bpV"/>
+            </connections>
+            <point key="canvasLocation" x="138.93129770992365" y="153.52112676056339"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="playerImage" width="414" height="276"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

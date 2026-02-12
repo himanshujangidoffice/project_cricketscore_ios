@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23094" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23084"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="SeriesDetailCell_TVC" rowHeight="70" id="KGk-i7-Jjw" customClass="SeriesDetailCell_TVC" customModule="CricbuzzPlus" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="70"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="70"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MeP-SY-wKY">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="70"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="EBs-in-eKu">
+                                <rect key="frame" x="10" y="11" width="300" height="48"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1Ko-02-ghp">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="23"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="1D1E20"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8I8-xf-UzO">
+                                        <rect key="frame" x="0.0" y="28" width="300" height="20"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20" id="XoE-Eg-ddd"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="696969"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Xx0-hz-EEp">
+                                <rect key="frame" x="0.0" y="69.333333333333329" width="320" height="0.6666666666666714"/>
+                                <color key="backgroundColor" name="DFDFDF"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="0.80000000000000004" id="oxT-2p-Wiz"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="EBs-in-eKu" secondAttribute="bottom" constant="11" id="1a0-DM-tz6"/>
+                            <constraint firstItem="Xx0-hz-EEp" firstAttribute="leading" secondItem="MeP-SY-wKY" secondAttribute="leading" id="5qY-QN-vkZ"/>
+                            <constraint firstAttribute="bottom" secondItem="Xx0-hz-EEp" secondAttribute="bottom" id="ben-M3-mmp"/>
+                            <constraint firstItem="EBs-in-eKu" firstAttribute="leading" secondItem="MeP-SY-wKY" secondAttribute="leading" constant="10" id="dct-ow-Yls"/>
+                            <constraint firstAttribute="trailing" secondItem="EBs-in-eKu" secondAttribute="trailing" constant="10" id="eTQ-04-pQ4"/>
+                            <constraint firstItem="EBs-in-eKu" firstAttribute="top" secondItem="MeP-SY-wKY" secondAttribute="top" constant="11" id="jLH-as-4o8"/>
+                            <constraint firstAttribute="trailing" secondItem="Xx0-hz-EEp" secondAttribute="trailing" id="sv5-J8-O0N"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="MeP-SY-wKY" secondAttribute="trailing" id="0A9-4B-3H4"/>
+                    <constraint firstItem="MeP-SY-wKY" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="J2l-7N-X9r"/>
+                    <constraint firstAttribute="bottom" secondItem="MeP-SY-wKY" secondAttribute="bottom" id="chd-To-gjb"/>
+                    <constraint firstItem="MeP-SY-wKY" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="u8x-HF-uvK"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <connections>
+                <outlet property="lbl_Date" destination="8I8-xf-UzO" id="e6G-0n-cIT"/>
+                <outlet property="lbl_MatchDetail" destination="1Ko-02-ghp" id="K55-iA-61j"/>
+                <outlet property="viewMainCard" destination="MeP-SY-wKY" id="PpY-Q9-qG0"/>
+            </connections>
+            <point key="canvasLocation" x="-3.0534351145038165" y="7.746478873239437"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="1D1E20">
+            <color red="0.11400000005960464" green="0.11800000071525574" blue="0.125" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="696969">
+            <color red="0.41200000047683716" green="0.41200000047683716" blue="0.41200000047683716" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="DFDFDF">
+            <color red="0.875" green="0.875" blue="0.875" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

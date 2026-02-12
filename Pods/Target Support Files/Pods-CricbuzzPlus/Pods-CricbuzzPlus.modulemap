@@ -1,0 +1,6 @@
+framework module Pods_CricbuzzPlus {
+  umbrella header "Pods-CricbuzzPlus-umbrella.h"
+
+  export *
+  module * { export * }
+}

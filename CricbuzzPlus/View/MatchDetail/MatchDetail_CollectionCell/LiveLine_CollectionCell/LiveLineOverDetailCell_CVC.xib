@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="LiveLineOverDetailCell_CVC" id="gTV-IL-0wX" customClass="LiveLineOverDetailCell_CVC" customModule="CricbuzzPlus" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="349" height="51"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="349" height="51"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="LAZ-SZ-qff">
+                        <rect key="frame" x="0.0" y="0.0" width="349" height="51"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6s6-8k-EBO">
+                                <rect key="frame" x="0.0" y="5" width="0.66666666666666663" height="41"/>
+                                <color key="backgroundColor" name="757575"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="0.5" id="CEO-fg-9lc"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="equalSpacing" alignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="c2f-om-9pg">
+                                <rect key="frame" x="10" y="0.0" width="339" height="51"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Over 17" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mkv-Q1-Oj0">
+                                        <rect key="frame" x="0.0" y="17" width="55" height="17"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="55" id="Zu1-hm-JAw"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="8F2721"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="nE9-eH-5tQ">
+                                        <rect key="frame" x="72.333333333333314" y="13" width="175" height="25"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FUJ-Zx-kuG">
+                                                <rect key="frame" x="0.0" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GSw-7a-Cpi">
+                                                        <rect key="frame" x="8.3333333333333428" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="25" id="XJm-Pq-VMG"/>
+                                                    <constraint firstItem="GSw-7a-Cpi" firstAttribute="centerY" secondItem="FUJ-Zx-kuG" secondAttribute="centerY" id="gcn-cU-EZZ"/>
+                                                    <constraint firstAttribute="width" constant="25" id="rAR-a5-4A6"/>
+                                                    <constraint firstItem="GSw-7a-Cpi" firstAttribute="centerX" secondItem="FUJ-Zx-kuG" secondAttribute="centerX" id="tXs-s0-dJ2"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ixW-OY-Po7">
+                                                <rect key="frame" x="30" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IRW-rp-uzz">
+                                                        <rect key="frame" x="8.3333333333333428" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="25" id="1aP-uq-7IB"/>
+                                                    <constraint firstAttribute="width" constant="25" id="3Nf-gj-aaW"/>
+                                                    <constraint firstItem="IRW-rp-uzz" firstAttribute="centerY" secondItem="ixW-OY-Po7" secondAttribute="centerY" id="Nzp-7f-w8B"/>
+                                                    <constraint firstItem="IRW-rp-uzz" firstAttribute="centerX" secondItem="ixW-OY-Po7" secondAttribute="centerX" id="hIj-iQ-J0p"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xhZ-Q6-1e9">
+                                                <rect key="frame" x="60.000000000000014" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fQc-9S-9jL">
+                                                        <rect key="frame" x="8.3333333333333144" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstItem="fQc-9S-9jL" firstAttribute="centerY" secondItem="xhZ-Q6-1e9" secondAttribute="centerY" id="1xk-Hs-GcV"/>
+                                                    <constraint firstAttribute="height" constant="25" id="EQq-zg-OZW"/>
+                                                    <constraint firstItem="fQc-9S-9jL" firstAttribute="centerX" secondItem="xhZ-Q6-1e9" secondAttribute="centerX" id="mam-4p-WxW"/>
+                                                    <constraint firstAttribute="width" constant="25" id="wLu-0Z-z9f"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="hv3-NS-Byn">
+                                                <rect key="frame" x="90.000000000000014" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ACC-pY-MtP">
+                                                        <rect key="frame" x="8.3333333333333144" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="25" id="MXJ-3c-DP2"/>
+                                                    <constraint firstAttribute="width" constant="25" id="RoV-Gg-FWH"/>
+                                                    <constraint firstItem="ACC-pY-MtP" firstAttribute="centerY" secondItem="hv3-NS-Byn" secondAttribute="centerY" id="SCb-Tb-aLl"/>
+                                                    <constraint firstItem="ACC-pY-MtP" firstAttribute="centerX" secondItem="hv3-NS-Byn" secondAttribute="centerX" id="heF-Ta-9bE"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KWB-d7-dyx">
+                                                <rect key="frame" x="120" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="i1o-k4-95b">
+                                                        <rect key="frame" x="8.3333333333333144" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="25" id="Opb-Eh-dga"/>
+                                                    <constraint firstAttribute="height" constant="25" id="Zm4-aZ-LDJ"/>
+                                                    <constraint firstItem="i1o-k4-95b" firstAttribute="centerX" secondItem="KWB-d7-dyx" secondAttribute="centerX" id="raB-XV-YLG"/>
+                                                    <constraint firstItem="i1o-k4-95b" firstAttribute="centerY" secondItem="KWB-d7-dyx" secondAttribute="centerY" id="sWz-dk-DC0"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dBo-Is-5hP">
+                                                <rect key="frame" x="150" y="0.0" width="25" height="25"/>
+                                                <subviews>
+                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tH7-j8-HyT">
+                                                        <rect key="frame" x="8.3333333333333144" y="5.333333333333333" width="8" height="14.333333333333336"/>
+                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="12"/>
+                                                        <nil key="textColor"/>
+                                                        <nil key="highlightedColor"/>
+                                                    </label>
+                                                </subviews>
+                                                <color key="backgroundColor" name="BDCDE7_tabSelection"/>
+                                                <constraints>
+                                                    <constraint firstItem="tH7-j8-HyT" firstAttribute="centerY" secondItem="dBo-Is-5hP" secondAttribute="centerY" id="AqJ-76-Akq"/>
+                                                    <constraint firstAttribute="height" constant="25" id="ZAB-XK-PJX"/>
+                                                    <constraint firstItem="tH7-j8-HyT" firstAttribute="centerX" secondItem="dBo-Is-5hP" secondAttribute="centerX" id="cd1-pP-QAT"/>
+                                                    <constraint firstAttribute="width" constant="25" id="ipH-Fl-3lL"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                    </stackView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="= 909 Runs" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Inw-ed-pwh">
+                                        <rect key="frame" x="264.33333333333331" y="17" width="74.666666666666686" height="17"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <color key="textColor" name="1D1E20"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="c2f-om-9pg" secondAttribute="trailing" id="6eT-0d-S8J"/>
+                            <constraint firstAttribute="bottom" secondItem="c2f-om-9pg" secondAttribute="bottom" id="EI6-9v-CFd"/>
+                            <constraint firstAttribute="bottom" secondItem="6s6-8k-EBO" secondAttribute="bottom" constant="5" id="MF9-OX-MdW"/>
+                            <constraint firstItem="6s6-8k-EBO" firstAttribute="leading" secondItem="LAZ-SZ-qff" secondAttribute="leading" id="V70-nB-AIu"/>
+                            <constraint firstItem="c2f-om-9pg" firstAttribute="leading" secondItem="LAZ-SZ-qff" secondAttribute="leading" constant="10" id="ZRB-C3-Zbq"/>
+                            <constraint firstItem="6s6-8k-EBO" firstAttribute="top" secondItem="LAZ-SZ-qff" secondAttribute="top" constant="5" id="qfv-jg-qgq"/>
+                            <constraint firstItem="c2f-om-9pg" firstAttribute="top" secondItem="LAZ-SZ-qff" secondAttribute="top" id="zLg-TM-2rx"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <constraints>
+                <constraint firstItem="LAZ-SZ-qff" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="1qR-OQ-7uc"/>
+                <constraint firstAttribute="trailing" secondItem="LAZ-SZ-qff" secondAttribute="trailing" id="BOY-Mp-yPY"/>
+                <constraint firstAttribute="bottom" secondItem="LAZ-SZ-qff" secondAttribute="bottom" id="e3v-Zu-FSM"/>
+                <constraint firstItem="LAZ-SZ-qff" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="hKh-wd-JjZ"/>
+            </constraints>
+            <size key="customSize" width="349" height="51"/>
+            <connections>
+                <outlet property="lbl_Ball_1_Status" destination="GSw-7a-Cpi" id="s0O-9x-JR0"/>
+                <outlet property="lbl_Ball_2_Status" destination="IRW-rp-uzz" id="KFT-On-u5h"/>
+                <outlet property="lbl_Ball_3_Status" destination="fQc-9S-9jL" id="whD-6e-s4g"/>
+                <outlet property="lbl_Ball_4_Status" destination="ACC-pY-MtP" id="uhK-iY-TA2"/>
+                <outlet property="lbl_Ball_5_Status" destination="i1o-k4-95b" id="hYV-9m-0PO"/>
+                <outlet property="lbl_Ball_6_Status" destination="tH7-j8-HyT" id="WZj-hn-UQ6"/>
+                <outlet property="lbl_Over" destination="Mkv-Q1-Oj0" id="h5l-1I-BdQ"/>
+                <outlet property="lbl_TotalRun" destination="Inw-ed-pwh" id="h3N-V7-3TT"/>
+                <outlet property="viewBall_1" destination="FUJ-Zx-kuG" id="VCn-eS-SLW"/>
+                <outlet property="viewBall_2" destination="ixW-OY-Po7" id="5uJ-U5-lRP"/>
+                <outlet property="viewBall_3" destination="xhZ-Q6-1e9" id="4OM-jF-5aW"/>
+                <outlet property="viewBall_4" destination="hv3-NS-Byn" id="oMB-yt-VBc"/>
+                <outlet property="viewBall_5" destination="KWB-d7-dyx" id="PYk-3p-lDc"/>
+                <outlet property="viewBall_6" destination="dBo-Is-5hP" id="YkI-zI-nyP"/>
+            </connections>
+            <point key="canvasLocation" x="225.19083969465649" y="-1.0563380281690142"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="1D1E20">
+            <color red="0.11400000005960464" green="0.11800000071525574" blue="0.125" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="757575">
+            <color red="0.45899999141693115" green="0.45899999141693115" blue="0.45899999141693115" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="8F2721">
+            <color red="0.56099998950958252" green="0.15299999713897705" blue="0.1289999932050705" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="BDCDE7_tabSelection">
+            <color red="0.74099999666213989" green="0.80400002002716064" blue="0.90600001811981201" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

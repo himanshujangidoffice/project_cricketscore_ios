@@ -1,0 +1,596 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Venues Detal Main ScreenVC-->
+        <scene sceneID="cR8-ba-09d">
+            <objects>
+                <viewController storyboardIdentifier="VenuesDetal_MainScreen_VC" id="iY5-n7-pNL" customClass="VenuesDetal_MainScreen_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="sQ6-9P-Qrn">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Igy-3C-BWV">
+                                <rect key="frame" x="0.0" y="59" width="393" height="793"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="b6b-lk-rA1">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="793"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5py-UX-Kh8">
+                                                <rect key="frame" x="0.0" y="0.0" width="393" height="88"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalSpacing" translatesAutoresizingMaskIntoConstraints="NO" id="ENc-yt-a0H">
+                                                        <rect key="frame" x="0.0" y="10" width="393" height="78"/>
+                                                        <subviews>
+                                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Znl-CF-AXG">
+                                                                <rect key="frame" x="0.0" y="0.0" width="393" height="30"/>
+                                                                <subviews>
+                                                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="DxC-Qe-Lya">
+                                                                        <rect key="frame" x="5" y="0.0" width="378" height="30"/>
+                                                                        <subviews>
+                                                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="N7C-96-8NK">
+                                                                                <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+                                                                                <subviews>
+                                                                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="backarrow" translatesAutoresizingMaskIntoConstraints="NO" id="oAq-EI-9NK">
+                                                                                        <rect key="frame" x="6" y="5" width="18" height="20"/>
+                                                                                        <color key="tintColor" name="white_FFFFFF"/>
+                                                                                        <constraints>
+                                                                                            <constraint firstAttribute="height" constant="20" id="528-5k-1Hi"/>
+                                                                                            <constraint firstAttribute="width" constant="18" id="cOV-et-Eab"/>
+                                                                                        </constraints>
+                                                                                    </imageView>
+                                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="4xF-b4-XOs">
+                                                                                        <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+                                                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                                        <connections>
+                                                                                            <action selector="actionBack:" destination="iY5-n7-pNL" eventType="touchUpInside" id="xfv-WW-4xG"/>
+                                                                                        </connections>
+                                                                                    </button>
+                                                                                </subviews>
+                                                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                                <constraints>
+                                                                                    <constraint firstItem="4xF-b4-XOs" firstAttribute="leading" secondItem="N7C-96-8NK" secondAttribute="leading" id="2EB-hQ-F8C"/>
+                                                                                    <constraint firstItem="4xF-b4-XOs" firstAttribute="top" secondItem="N7C-96-8NK" secondAttribute="top" id="4PL-Z8-Ay6"/>
+                                                                                    <constraint firstAttribute="width" secondItem="N7C-96-8NK" secondAttribute="height" multiplier="1:1" id="SPD-mc-60j"/>
+                                                                                    <constraint firstAttribute="bottom" secondItem="4xF-b4-XOs" secondAttribute="bottom" id="Xf6-Ov-Goc"/>
+                                                                                    <constraint firstItem="oAq-EI-9NK" firstAttribute="centerX" secondItem="N7C-96-8NK" secondAttribute="centerX" id="eao-1r-ggg"/>
+                                                                                    <constraint firstAttribute="trailing" secondItem="4xF-b4-XOs" secondAttribute="trailing" id="hPk-5O-3Z2"/>
+                                                                                    <constraint firstItem="oAq-EI-9NK" firstAttribute="centerY" secondItem="N7C-96-8NK" secondAttribute="centerY" id="sel-4k-RNZ"/>
+                                                                                </constraints>
+                                                                            </view>
+                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="BAN-W v ML" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="s5Y-FK-G5t">
+                                                                                <rect key="frame" x="35" y="0.0" width="308" height="30"/>
+                                                                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="18"/>
+                                                                                <color key="textColor" name="white_FFFFFF"/>
+                                                                                <nil key="highlightedColor"/>
+                                                                            </label>
+                                                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f8T-oH-Qf4">
+                                                                                <rect key="frame" x="348" y="0.0" width="30" height="30"/>
+                                                                                <subviews>
+                                                                                    <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="backarrow" translatesAutoresizingMaskIntoConstraints="NO" id="Hza-Bo-8ca">
+                                                                                        <rect key="frame" x="6" y="5" width="18" height="20"/>
+                                                                                        <color key="tintColor" name="white_FFFFFF"/>
+                                                                                        <constraints>
+                                                                                            <constraint firstAttribute="width" constant="18" id="65l-Vi-NAQ"/>
+                                                                                            <constraint firstAttribute="height" constant="20" id="bsk-wg-C4B"/>
+                                                                                        </constraints>
+                                                                                    </imageView>
+                                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wTe-Qw-3rj">
+                                                                                        <rect key="frame" x="0.0" y="0.0" width="30" height="30"/>
+                                                                                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                                                                        <connections>
+                                                                                            <action selector="actionBack:" destination="iY5-n7-pNL" eventType="touchUpInside" id="cu3-7V-8vi"/>
+                                                                                        </connections>
+                                                                                    </button>
+                                                                                </subviews>
+                                                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                                <constraints>
+                                                                                    <constraint firstItem="wTe-Qw-3rj" firstAttribute="leading" secondItem="f8T-oH-Qf4" secondAttribute="leading" id="D5j-rA-0gu"/>
+                                                                                    <constraint firstAttribute="bottom" secondItem="wTe-Qw-3rj" secondAttribute="bottom" id="HDf-br-s4U"/>
+                                                                                    <constraint firstItem="Hza-Bo-8ca" firstAttribute="centerY" secondItem="f8T-oH-Qf4" secondAttribute="centerY" id="HOE-OB-oLy"/>
+                                                                                    <constraint firstAttribute="trailing" secondItem="wTe-Qw-3rj" secondAttribute="trailing" id="IpX-fH-Th6"/>
+                                                                                    <constraint firstAttribute="width" secondItem="f8T-oH-Qf4" secondAttribute="height" multiplier="1:1" id="Lri-ID-oRm"/>
+                                                                                    <constraint firstItem="Hza-Bo-8ca" firstAttribute="centerX" secondItem="f8T-oH-Qf4" secondAttribute="centerX" id="dIm-Sh-AgP"/>
+                                                                                    <constraint firstItem="wTe-Qw-3rj" firstAttribute="top" secondItem="f8T-oH-Qf4" secondAttribute="top" id="peT-eU-jJa"/>
+                                                                                    <constraint firstAttribute="width" secondItem="f8T-oH-Qf4" secondAttribute="height" multiplier="1:1" id="w5w-qL-ZZv"/>
+                                                                                </constraints>
+                                                                            </view>
+                                                                        </subviews>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="height" constant="30" id="boJ-AT-BD6"/>
+                                                                        </constraints>
+                                                                    </stackView>
+                                                                </subviews>
+                                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="trailing" secondItem="DxC-Qe-Lya" secondAttribute="trailing" constant="10" id="1b3-y6-iWO"/>
+                                                                    <constraint firstItem="DxC-Qe-Lya" firstAttribute="top" secondItem="Znl-CF-AXG" secondAttribute="top" id="FGz-PH-NU8"/>
+                                                                    <constraint firstAttribute="bottom" secondItem="DxC-Qe-Lya" secondAttribute="bottom" id="SFB-av-bCZ"/>
+                                                                    <constraint firstItem="DxC-Qe-Lya" firstAttribute="leading" secondItem="Znl-CF-AXG" secondAttribute="leading" constant="5" id="xl8-O4-s0B"/>
+                                                                </constraints>
+                                                            </view>
+                                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="fNe-WH-DNg">
+                                                                <rect key="frame" x="0.0" y="38" width="393" height="40"/>
+                                                                <subviews>
+                                                                    <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="prototypes" translatesAutoresizingMaskIntoConstraints="NO" id="TpC-hR-zM1">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="393" height="40"/>
+                                                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                        <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="0.0" minimumInteritemSpacing="0.0" id="iII-Mn-85E">
+                                                                            <size key="itemSize" width="130" height="32"/>
+                                                                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                                                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                                                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                                                                        </collectionViewFlowLayout>
+                                                                        <cells/>
+                                                                    </collectionView>
+                                                                </subviews>
+                                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                                <constraints>
+                                                                    <constraint firstItem="TpC-hR-zM1" firstAttribute="leading" secondItem="fNe-WH-DNg" secondAttribute="leading" id="BOZ-oD-nRc"/>
+                                                                    <constraint firstAttribute="height" constant="40" id="Lcl-AN-ZjB"/>
+                                                                    <constraint firstAttribute="bottom" secondItem="TpC-hR-zM1" secondAttribute="bottom" id="WHv-ns-lsX"/>
+                                                                    <constraint firstAttribute="trailing" secondItem="TpC-hR-zM1" secondAttribute="trailing" id="d8W-sV-7Wo"/>
+                                                                    <constraint firstItem="TpC-hR-zM1" firstAttribute="top" secondItem="fNe-WH-DNg" secondAttribute="top" id="fLa-uO-V3g"/>
+                                                                </constraints>
+                                                            </view>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" name="00B886"/>
+                                                <constraints>
+                                                    <constraint firstItem="ENc-yt-a0H" firstAttribute="top" secondItem="5py-UX-Kh8" secondAttribute="top" constant="10" id="5xC-AJ-WEI"/>
+                                                    <constraint firstAttribute="bottom" secondItem="ENc-yt-a0H" secondAttribute="bottom" id="78a-xc-G1d"/>
+                                                    <constraint firstAttribute="trailing" secondItem="ENc-yt-a0H" secondAttribute="trailing" id="FtO-IF-9Db"/>
+                                                    <constraint firstItem="ENc-yt-a0H" firstAttribute="leading" secondItem="5py-UX-Kh8" secondAttribute="leading" id="cFl-7T-ddj"/>
+                                                </constraints>
+                                            </view>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="QmD-bh-tgD">
+                                                <rect key="frame" x="0.0" y="90" width="393" height="703"/>
+                                                <subviews>
+                                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yn0-xv-iIE">
+                                                        <rect key="frame" x="0.0" y="0.0" width="393" height="703"/>
+                                                    </scrollView>
+                                                </subviews>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                <constraints>
+                                                    <constraint firstItem="Yn0-xv-iIE" firstAttribute="top" secondItem="QmD-bh-tgD" secondAttribute="top" id="NRd-Cy-SzA"/>
+                                                    <constraint firstItem="Yn0-xv-iIE" firstAttribute="leading" secondItem="QmD-bh-tgD" secondAttribute="leading" id="uGk-Eb-9JB"/>
+                                                    <constraint firstAttribute="trailing" secondItem="Yn0-xv-iIE" secondAttribute="trailing" id="wPt-Lv-CDb"/>
+                                                    <constraint firstAttribute="bottom" secondItem="Yn0-xv-iIE" secondAttribute="bottom" id="xaV-HB-9TB"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="b6b-lk-rA1" secondAttribute="trailing" id="205-KE-bz9"/>
+                                    <constraint firstItem="b6b-lk-rA1" firstAttribute="leading" secondItem="Igy-3C-BWV" secondAttribute="leading" id="FwP-nM-5YM"/>
+                                    <constraint firstAttribute="bottom" secondItem="b6b-lk-rA1" secondAttribute="bottom" id="Iru-jc-zJ6"/>
+                                    <constraint firstItem="b6b-lk-rA1" firstAttribute="top" secondItem="Igy-3C-BWV" secondAttribute="top" id="cNI-sw-qIw"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="1h5-eG-Mhx"/>
+                        <color key="backgroundColor" name="00B886"/>
+                        <constraints>
+                            <constraint firstItem="Igy-3C-BWV" firstAttribute="leading" secondItem="sQ6-9P-Qrn" secondAttribute="leading" id="9dy-bP-LNT"/>
+                            <constraint firstAttribute="trailing" secondItem="Igy-3C-BWV" secondAttribute="trailing" id="Yzi-wY-qfc"/>
+                            <constraint firstAttribute="bottom" secondItem="Igy-3C-BWV" secondAttribute="bottom" id="Zwe-uK-C1O"/>
+                            <constraint firstItem="Igy-3C-BWV" firstAttribute="top" secondItem="1h5-eG-Mhx" secondAttribute="top" id="fud-Di-vUG"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="collectionTabList" destination="TpC-hR-zM1" id="1tL-dx-ZKH"/>
+                        <outlet property="lbl_Title" destination="s5Y-FK-G5t" id="SYN-gR-8fj"/>
+                        <outlet property="scrollview" destination="Yn0-xv-iIE" id="G1J-vi-xuV"/>
+                        <outlet property="viewTopSection" destination="fNe-WH-DNg" id="7ad-aW-Sb0"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="v8e-L3-eyf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-764.12213740458014" y="-76.760563380281695"/>
+        </scene>
+        <!--Venues Detal Info ScreenVC-->
+        <scene sceneID="Soe-49-fQL">
+            <objects>
+                <viewController storyboardIdentifier="VenuesDetal_InfoScreen_VC" id="qto-p6-21V" customClass="VenuesDetal_InfoScreen_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="lvj-UG-9NR">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CZx-Pq-FCD">
+                                <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                                <subviews>
+                                    <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="IPF-Er-U3M">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="759"/>
+                                        <subviews>
+                                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mD8-oc-cZa">
+                                                <rect key="frame" x="0.0" y="0.0" width="393" height="646"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="30" translatesAutoresizingMaskIntoConstraints="NO" id="gqt-6o-NoC">
+                                                        <rect key="frame" x="0.0" y="10" width="393" height="626"/>
+                                                        <subviews>
+                                                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="DRL-FO-aJp">
+                                                                <rect key="frame" x="0.0" y="0.0" width="393" height="160"/>
+                                                                <constraints>
+                                                                    <constraint firstAttribute="height" constant="160" id="WcJ-Z1-HZW"/>
+                                                                </constraints>
+                                                            </imageView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="qyn-d2-jq5">
+                                                                <rect key="frame" x="0.0" y="190" width="393" height="203"/>
+                                                                <subviews>
+                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="  FACTS" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SE9-R8-m4p">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="393" height="24"/>
+                                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                                                        <nil key="textColor"/>
+                                                                        <nil key="highlightedColor"/>
+                                                                    </label>
+                                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ygb-DK-dAw">
+                                                                        <rect key="frame" x="0.0" y="29" width="393" height="174"/>
+                                                                        <subviews>
+                                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="t8A-cq-Jlz">
+                                                                                <rect key="frame" x="8" y="8" width="377" height="158"/>
+                                                                                <subviews>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="MUV-qx-xZf">
+                                                                                        <rect key="frame" x="0.0" y="0.0" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Capacity" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fKd-Cy-SuR">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="dis-k5-Oxj"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DHz-fV-BEc">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="XbR-3M-yiF">
+                                                                                        <rect key="frame" x="0.0" y="28" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Known As" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="WlI-ih-TmD">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="4Ga-EW-Tq8"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qRh-JI-GyL">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="nw1-4P-w3G">
+                                                                                        <rect key="frame" x="0.0" y="56" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ends" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="x0j-bP-HFf">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="zyR-C5-nRo"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Yvp-ab-hZs">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Srr-AF-Zfh">
+                                                                                        <rect key="frame" x="0.0" y="84" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Location" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yav-8q-1Q1">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="2Ep-LG-Rqt"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Vfj-3T-Ubf">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oPb-8v-bo8">
+                                                                                        <rect key="frame" x="0.0" y="112" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Time Zone" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5Gp-0A-SKB">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="LJi-wg-FtT"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="is0-Qa-eJf">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="9mF-o5-idt">
+                                                                                        <rect key="frame" x="0.0" y="140" width="377" height="18"/>
+                                                                                        <subviews>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Flood Lights" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DVb-ug-fD6">
+                                                                                                <rect key="frame" x="0.0" y="0.0" width="140" height="18"/>
+                                                                                                <constraints>
+                                                                                                    <constraint firstAttribute="width" constant="140" id="VJY-mt-QNz"/>
+                                                                                                </constraints>
+                                                                                                <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                                                                                                <color key="textColor" name="757575"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="034-H4-deb">
+                                                                                                <rect key="frame" x="140" y="0.0" width="237" height="18"/>
+                                                                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                                                                <nil key="textColor"/>
+                                                                                                <nil key="highlightedColor"/>
+                                                                                            </label>
+                                                                                        </subviews>
+                                                                                    </stackView>
+                                                                                </subviews>
+                                                                            </stackView>
+                                                                        </subviews>
+                                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="trailing" secondItem="t8A-cq-Jlz" secondAttribute="trailing" constant="8" id="48g-Cn-6uX"/>
+                                                                            <constraint firstAttribute="bottom" secondItem="t8A-cq-Jlz" secondAttribute="bottom" constant="8" id="5p3-T8-jiZ"/>
+                                                                            <constraint firstItem="t8A-cq-Jlz" firstAttribute="leading" secondItem="ygb-DK-dAw" secondAttribute="leading" constant="8" id="G7s-Si-EoU"/>
+                                                                            <constraint firstItem="t8A-cq-Jlz" firstAttribute="top" secondItem="ygb-DK-dAw" secondAttribute="top" constant="8" id="IRy-mr-IZb"/>
+                                                                        </constraints>
+                                                                    </view>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="5" translatesAutoresizingMaskIntoConstraints="NO" id="Ntg-Y2-erX">
+                                                                <rect key="frame" x="0.0" y="423" width="393" height="203"/>
+                                                                <subviews>
+                                                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="  Profile" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sgj-8Q-iPT">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="393" height="24"/>
+                                                                        <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="20"/>
+                                                                        <nil key="textColor"/>
+                                                                        <nil key="highlightedColor"/>
+                                                                    </label>
+                                                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kum-pp-Olj">
+                                                                        <rect key="frame" x="0.0" y="29" width="393" height="174"/>
+                                                                        <subviews>
+                                                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9tb-m5-jfJ">
+                                                                                <rect key="frame" x="8" y="8" width="377" height="158"/>
+                                                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                                                <nil key="textColor"/>
+                                                                                <nil key="highlightedColor"/>
+                                                                            </label>
+                                                                        </subviews>
+                                                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                                                        <constraints>
+                                                                            <constraint firstAttribute="trailing" secondItem="9tb-m5-jfJ" secondAttribute="trailing" constant="8" id="Fth-GX-ilz"/>
+                                                                            <constraint firstAttribute="bottom" secondItem="9tb-m5-jfJ" secondAttribute="bottom" constant="8" id="KhI-kD-oBo"/>
+                                                                            <constraint firstItem="9tb-m5-jfJ" firstAttribute="top" secondItem="kum-pp-Olj" secondAttribute="top" constant="8" id="b1G-Nn-ETa"/>
+                                                                            <constraint firstItem="9tb-m5-jfJ" firstAttribute="leading" secondItem="kum-pp-Olj" secondAttribute="leading" constant="8" id="ybK-Nj-Fc1"/>
+                                                                        </constraints>
+                                                                    </view>
+                                                                </subviews>
+                                                            </stackView>
+                                                        </subviews>
+                                                    </stackView>
+                                                </subviews>
+                                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <constraints>
+                                                    <constraint firstItem="gqt-6o-NoC" firstAttribute="top" secondItem="mD8-oc-cZa" secondAttribute="top" constant="10" id="Mm8-WA-8O4"/>
+                                                    <constraint firstAttribute="bottom" secondItem="gqt-6o-NoC" secondAttribute="bottom" constant="10" id="Rli-kN-pBJ"/>
+                                                    <constraint firstItem="gqt-6o-NoC" firstAttribute="leading" secondItem="mD8-oc-cZa" secondAttribute="leading" id="oRx-dL-rCN"/>
+                                                    <constraint firstAttribute="trailing" secondItem="gqt-6o-NoC" secondAttribute="trailing" id="qdT-Cj-KqC"/>
+                                                </constraints>
+                                            </view>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="mD8-oc-cZa" secondAttribute="trailing" id="74E-3T-BHJ"/>
+                                            <constraint firstItem="mD8-oc-cZa" firstAttribute="top" secondItem="IPF-Er-U3M" secondAttribute="top" id="DJO-aN-Bie"/>
+                                            <constraint firstItem="mD8-oc-cZa" firstAttribute="leading" secondItem="IPF-Er-U3M" secondAttribute="leading" id="DmG-89-IWU"/>
+                                            <constraint firstAttribute="bottom" secondItem="mD8-oc-cZa" secondAttribute="bottom" id="gIA-nT-OEY"/>
+                                        </constraints>
+                                        <viewLayoutGuide key="contentLayoutGuide" id="0RV-8s-wHT"/>
+                                        <viewLayoutGuide key="frameLayoutGuide" id="0Ly-Yw-Tag"/>
+                                    </scrollView>
+                                </subviews>
+                                <color key="backgroundColor" name="ECEDEF_bg"/>
+                                <constraints>
+                                    <constraint firstItem="IPF-Er-U3M" firstAttribute="top" secondItem="CZx-Pq-FCD" secondAttribute="top" id="3bC-Km-18I"/>
+                                    <constraint firstItem="mD8-oc-cZa" firstAttribute="width" secondItem="CZx-Pq-FCD" secondAttribute="width" id="WSQ-YK-SbR"/>
+                                    <constraint firstItem="IPF-Er-U3M" firstAttribute="leading" secondItem="CZx-Pq-FCD" secondAttribute="leading" id="cof-4v-AeL"/>
+                                    <constraint firstAttribute="bottom" secondItem="IPF-Er-U3M" secondAttribute="bottom" id="kxL-Fn-cnh"/>
+                                    <constraint firstItem="mD8-oc-cZa" firstAttribute="height" secondItem="CZx-Pq-FCD" secondAttribute="height" priority="250" id="p80-aa-LMi"/>
+                                    <constraint firstAttribute="trailing" secondItem="IPF-Er-U3M" secondAttribute="trailing" id="xxH-p3-J1H"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ahG-Ks-QZN"/>
+                        <color key="backgroundColor" name="ECEDEF_bg"/>
+                        <constraints>
+                            <constraint firstItem="ahG-Ks-QZN" firstAttribute="trailing" secondItem="CZx-Pq-FCD" secondAttribute="trailing" id="4Hf-nW-SOT"/>
+                            <constraint firstItem="CZx-Pq-FCD" firstAttribute="leading" secondItem="ahG-Ks-QZN" secondAttribute="leading" id="BNS-eW-FWO"/>
+                            <constraint firstItem="CZx-Pq-FCD" firstAttribute="top" secondItem="ahG-Ks-QZN" secondAttribute="top" id="Hr3-FK-ftX"/>
+                            <constraint firstItem="ahG-Ks-QZN" firstAttribute="bottom" secondItem="CZx-Pq-FCD" secondAttribute="bottom" id="dx5-lY-SJB"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="imgProfile" destination="DRL-FO-aJp" id="LDo-ka-zY4"/>
+                        <outlet property="lbl_Capacity" destination="DHz-fV-BEc" id="xff-PL-zzn"/>
+                        <outlet property="lbl_Ends" destination="Yvp-ab-hZs" id="dC5-yt-1Sf"/>
+                        <outlet property="lbl_FloodLights" destination="034-H4-deb" id="k56-5x-Tam"/>
+                        <outlet property="lbl_KnownAs" destination="qRh-JI-GyL" id="gsO-o1-bPa"/>
+                        <outlet property="lbl_Location" destination="Vfj-3T-Ubf" id="Ag9-7c-NTW"/>
+                        <outlet property="lbl_Profile" destination="9tb-m5-jfJ" id="pbL-X8-Y8o"/>
+                        <outlet property="lbl_TimeZone" destination="is0-Qa-eJf" id="IVE-FW-BES"/>
+                        <outlet property="viewFacts" destination="ygb-DK-dAw" id="3Ud-fL-ygC"/>
+                        <outlet property="viewProfile" destination="kum-pp-Olj" id="Kpi-LF-8Z3"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="t6k-UR-lvN" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-1625.1908396946565" y="657.74647887323943"/>
+        </scene>
+        <!--Venues Detal Matches ScreenVC-->
+        <scene sceneID="HrV-P4-4Sl">
+            <objects>
+                <viewController storyboardIdentifier="VenuesDetal_MatchesScreen_VC" id="7ne-be-KC0" customClass="VenuesDetal_MatchesScreen_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="3oy-xA-h36">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="B9N-ds-QhV">
+                                <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="FbA-dL-GYP">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="30"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="South Africa tour of England 2025" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4lC-lL-0BW">
+                                                <rect key="frame" x="8" y="8" width="377" height="14"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" name="96F2E3"/>
+                                        <constraints>
+                                            <constraint firstAttribute="bottom" secondItem="4lC-lL-0BW" secondAttribute="bottom" constant="8" id="EsR-kR-Nvr"/>
+                                            <constraint firstItem="4lC-lL-0BW" firstAttribute="leading" secondItem="FbA-dL-GYP" secondAttribute="leading" constant="8" id="YYi-Wd-fOf"/>
+                                            <constraint firstAttribute="height" constant="30" id="amP-2t-XNg"/>
+                                            <constraint firstItem="4lC-lL-0BW" firstAttribute="top" secondItem="FbA-dL-GYP" secondAttribute="top" constant="8" id="c6G-uw-ymI"/>
+                                            <constraint firstAttribute="trailing" secondItem="4lC-lL-0BW" secondAttribute="trailing" constant="8" id="omb-Su-1pm"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="mxG-pv-xEt">
+                                        <rect key="frame" x="0.0" y="30" width="393" height="729"/>
+                                        <subviews>
+                                            <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="zi0-hd-dwc">
+                                                <rect key="frame" x="0.0" y="0.0" width="393" height="729"/>
+                                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                            </tableView>
+                                        </subviews>
+                                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <constraints>
+                                            <constraint firstAttribute="trailing" secondItem="zi0-hd-dwc" secondAttribute="trailing" id="78p-kU-Uhf"/>
+                                            <constraint firstItem="zi0-hd-dwc" firstAttribute="leading" secondItem="mxG-pv-xEt" secondAttribute="leading" id="S0U-1D-yIh"/>
+                                            <constraint firstAttribute="bottom" secondItem="zi0-hd-dwc" secondAttribute="bottom" id="f2X-XZ-9ND"/>
+                                            <constraint firstItem="zi0-hd-dwc" firstAttribute="top" secondItem="mxG-pv-xEt" secondAttribute="top" id="lvm-te-bNb"/>
+                                        </constraints>
+                                    </view>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wat-Pu-cbS"/>
+                        <color key="backgroundColor" name="ECEDEF_bg"/>
+                        <constraints>
+                            <constraint firstItem="B9N-ds-QhV" firstAttribute="bottom" secondItem="wat-Pu-cbS" secondAttribute="bottom" id="Psd-6x-UeN"/>
+                            <constraint firstItem="B9N-ds-QhV" firstAttribute="top" secondItem="wat-Pu-cbS" secondAttribute="top" id="RRW-ZU-NPE"/>
+                            <constraint firstItem="B9N-ds-QhV" firstAttribute="leading" secondItem="wat-Pu-cbS" secondAttribute="leading" id="Wte-O0-BVv"/>
+                            <constraint firstItem="B9N-ds-QhV" firstAttribute="trailing" secondItem="wat-Pu-cbS" secondAttribute="trailing" id="bpI-yz-MVJ"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="lbl_Details" destination="4lC-lL-0BW" id="tiz-ll-gO4"/>
+                        <outlet property="tbl_SquadsList" destination="zi0-hd-dwc" id="e0z-Xy-oRS"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="yQI-gZ-qZI" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-764" y="658"/>
+        </scene>
+        <!--Venues Detal Stats ScreenVC-->
+        <scene sceneID="1VU-px-5nt">
+            <objects>
+                <viewController storyboardIdentifier="VenuesDetal_StatsScreen_VC" id="KpB-8c-yIB" customClass="VenuesDetal_StatsScreen_VC" customModule="CricbuzzPlus" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="97o-W5-G4d">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="aF4-af-DUA">
+                                <rect key="frame" x="0.0" y="59" width="393" height="759"/>
+                                <subviews>
+                                    <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="6rU-Yt-I91">
+                                        <rect key="frame" x="0.0" y="0.0" width="393" height="759"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </tableView>
+                                </subviews>
+                                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="6rU-Yt-I91" secondAttribute="trailing" id="GS4-Nc-kst"/>
+                                    <constraint firstItem="6rU-Yt-I91" firstAttribute="leading" secondItem="aF4-af-DUA" secondAttribute="leading" id="cpq-rO-dok"/>
+                                    <constraint firstItem="6rU-Yt-I91" firstAttribute="top" secondItem="aF4-af-DUA" secondAttribute="top" id="iq1-AY-MqY"/>
+                                    <constraint firstAttribute="bottom" secondItem="6rU-Yt-I91" secondAttribute="bottom" id="wH9-a2-JPO"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="gUM-db-inS"/>
+                        <color key="backgroundColor" name="ECEDEF_bg"/>
+                        <constraints>
+                            <constraint firstItem="gUM-db-inS" firstAttribute="trailing" secondItem="aF4-af-DUA" secondAttribute="trailing" id="Ikl-wc-WEg"/>
+                            <constraint firstItem="aF4-af-DUA" firstAttribute="top" secondItem="gUM-db-inS" secondAttribute="top" id="S24-1b-cjV"/>
+                            <constraint firstItem="gUM-db-inS" firstAttribute="bottom" secondItem="aF4-af-DUA" secondAttribute="bottom" id="Sdr-9Y-MiS"/>
+                            <constraint firstItem="aF4-af-DUA" firstAttribute="leading" secondItem="gUM-db-inS" secondAttribute="leading" id="qxX-eD-tw4"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="tbl_VenueStatsList" destination="6rU-Yt-I91" id="rQ5-t3-WYD"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="vrW-C7-1AF" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="76" y="658"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="backarrow" width="512" height="512"/>
+        <namedColor name="00B886">
+            <color red="0.0" green="0.72200000286102295" blue="0.52499997615814209" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="757575">
+            <color red="0.45899999141693115" green="0.45899999141693115" blue="0.45899999141693115" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="96F2E3">
+            <color red="0.58799999952316284" green="0.94900000095367432" blue="0.88999998569488525" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="ECEDEF_bg">
+            <color red="0.92500001192092896" green="0.92900002002716064" blue="0.93699997663497925" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="white_FFFFFF">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
